@@ -1,0 +1,28 @@
+{
+  "Navya": {
+    "name": "Navya",
+    "password_hash": "scrypt:32768:8:1$WxC8XPOsEMxbpaes$256874fee2f4e120b7cd97e73069c93f0fe6699a2893f9ce6cba049412bdb574c3d45a275c9b3ac5746a712c1c947f54fe67fca54d6952610ba57201882ec774"
+  },
+  "jhansi": {
+    "name": "jhansi",
+    "password_hash": "scrypt:32768:8:1$2aT1jmaJVhm3YK1Z$0d2b4559906535ff960ce52974ad5d04d36f7b36f6ae607bacd79940e19364b568ec539d1794444d5e4d162845c149720f6f99f7f093bac45bd6539bdb26ad4e"
+  },
+  "Jhansi": {
+    "name": "Jhansi",
+    "email": "",
+    "phone": "",
+    "password_hash": "scrypt:32768:8:1$AdyzTWGYWx0zhe9r$3490eb618fbe02ce7bcd568219b9d5460b4b30e3c9e94b37c9713df03df2177adddba1cabdb35d506f97dee02b522c148fa246222731b292a11d70999fa1b860"
+  },
+  "Navya pagadala": {
+    "name": "Navya pagadala",
+    "email": "navyapagadala731@gmail.com",
+    "phone": "+919030430176",
+    "password_hash": "scrypt:32768:8:1$4qwFrJvLt2GTP0KF$1410cab98b2c4d2fdd00ddf0d5cbe3a566b6b05a40dd5038d810e51047115961ab9e9545b457cefc5cd18ce0a750dbdc4e10d7027eec371289e51a733d76ece6"
+  },
+  "MeghanaNanneboina": {
+    "name": "MeghanaNanneboina",
+    "email": "meghana.nanneboina@gmail.com",
+    "phone": "9030146484",
+    "password_hash": "scrypt:32768:8:1$NG3S7ZG6WbWFwjpd$95a0e4bd9c46eb920c6cb37bb3cfa893e961c16b00c8f6227acf5f54275475caddffe7af93ce4d386d176c567c1c61ae58de5020e0485c74027b4062af1d030b"
+  }
+}

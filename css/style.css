@@ -1,0 +1,39 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f8fbff 0%, #eef4ff 100%);
+  color: #1f2937;
+}
+
+.hero {
+  padding: 90px 0 50px;
+  background: linear-gradient(120deg, #0f172a 0%, #2563eb 100%);
+  color: white;
+}
+
+.card {
+  border: none;
+  border-radius: 1.2rem;
+}
+
+.step-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.step-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08);
+}
+
+.badge {
+  font-size: 0.9rem;
+  padding: 0.55rem 0.8rem;
+}
+
+#resultCard {
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
